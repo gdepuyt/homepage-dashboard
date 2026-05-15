@@ -1,0 +1,49 @@
+# https://gethomepage.dev/latest/configs/services/
+- Infrastructure:
+    - Glances:
+        icon: glances.png
+        href: https://glances.dpg-cloud.com
+        description: System Monitor
+    - Dozzle:
+        icon: dozzle.png
+        href: https://dozzle.dpg-cloud.com
+        description: Docker Log Viewer
+    - Dokploy:
+        icon: dokploy.png
+        href: https://dokploy.dpg-cloud.com
+        description: Deployment Manager
+
+- External Services:
+    - GitHub:
+        icon: github.png
+        href: https://github.com/gdepuyt
+        description: Source Control
+    - Cloudflare:
+        icon: cloudflare.png
+        href: https://dash.cloudflare.com/
+        description: DNS & Security
+    - Contabo:
+        icon: contabo.png
+        href: https://my.contabo.com/
+        description: VPS Management
+    - Tailscale:
+        icon: tailscale.png
+        href: https://login.tailscale.com/
+        description: Mesh VPN Console
+
+- Documentation:
+    - Homepage Docs:
+        icon: sh-homepage.png
+        href: https://gethomepage.dev/
+        description: Dashboard documentation
+    # Add your own documentation links here
+
+- AI:
+    - Gemini:
+        icon: google-gemini.png
+        href: https://gemini.google.com/
+        description: Google AI
+    - Perplexity:
+        icon: perplexity.png
+        href: https://www.perplexity.ai/
+        description: AI Search Engine
